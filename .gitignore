@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# pybridge client copied next to the plugin for local use
+fathom_binja/x64dbg_bridge.py
+/dist/
